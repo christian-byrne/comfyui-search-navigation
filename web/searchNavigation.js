@@ -1,7 +1,7 @@
-import { $el, ComfyUI } from "../../scripts/ui.js";
 import { api } from "../../scripts/api.js";
 import { app } from "../../scripts/app.js";
-import { ComfyDialog } from "../../scripts/ui/dialog.js";
+const { $el, ComfyUI } = window.comfyAPI.ui;
+const { ComfyDialog } = window.comfyAPI.dialog;
 
 const SHOW_ON_LOAD = false;
 // Based on https://github.com/comfyanonymous/ComfyUI/blob/master/web/scripts/ui/settings.js
